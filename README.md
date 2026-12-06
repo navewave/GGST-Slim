@@ -8,11 +8,13 @@ This tool contains no game files. It rewrites your own install.
 
 ## Use
 
-1. Download `GGST-Slim.bat` (from the repo or [Releases](../../releases)).
-2. Drop `GGST-Slim.bat` directly into your `GUILTY GEAR STRIVE` game folder (beside `GGST.exe`). A subfolder also works; its name does not matter.
-3. Close the game and double-click `GGST-Slim.bat`. It asks a few questions, shows a summary, and changes nothing until you confirm.
+1. Download `GGST-Slim.exe` from [Releases](../../releases) (no Python needed), or `GGST-Slim.bat` if you already have Python 3.
+2. Drop it directly into your `GUILTY GEAR STRIVE` game folder (beside `GGST.exe`). A subfolder also works; its name does not matter.
+3. Close the game and run `GGST-Slim.exe` (or `GGST-Slim.bat`). It asks a few questions, shows a summary, and changes nothing until you confirm.
 
-Install Python 3 first. The BAT checks for `pycryptodome` and asks to install it if missing (`py -3 -m pip install --user pycryptodome`).
+Windows may say it "protected your PC", because the exe isn't signed. Click **More info → Run anyway**.
+
+If using `GGST-Slim.bat`, install Python 3 first. The BAT checks for `pycryptodome` and asks to install it if missing (`py -3 -m pip install --user pycryptodome`).
 
 ## What it asks
 
